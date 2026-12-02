@@ -88,11 +88,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "c:\\Users\\Omkar6363\\Dotnet\\MiddlewareDemo\\MiddlewareDemo.csproj",
+      "projectUniqueName": "C:\\Users\\Omkar6363\\Dotnet\\MiddlewareDemo\\MiddlewareDemo.csproj",
       "projectName": "MiddlewareDemo",
-      "projectPath": "c:\\Users\\Omkar6363\\Dotnet\\MiddlewareDemo\\MiddlewareDemo.csproj",
+      "projectPath": "C:\\Users\\Omkar6363\\Dotnet\\MiddlewareDemo\\MiddlewareDemo.csproj",
       "packagesPath": "C:\\Users\\Omkar6363\\.nuget\\packages\\",
-      "outputPath": "c:\\Users\\Omkar6363\\Dotnet\\MiddlewareDemo\\obj\\",
+      "outputPath": "C:\\Users\\Omkar6363\\Dotnet\\MiddlewareDemo\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Omkar6363\\AppData\\Roaming\\NuGet\\NuGet.Config",
